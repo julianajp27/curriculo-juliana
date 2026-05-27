@@ -2,55 +2,115 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Currículo - Juliana Jardim</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo - Juliana Jardim de Paula</title>
+    <!-- Fonte Moderna (Poppins) do Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Ícones Profissionais (FontAwesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Conectando o arquivo de estilos -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-       <div class="container">
-        <header>
-            <h1>Juliana Jardim</h1>
-            <img src="images/juliana.jpg" alt="Foto de Juliana" class="foto-perfil">
-            <p>Administradora | Pós em Controladoria | Experiência em banco</p>
-        </header>
 
-        <section class="info">
-            <h2>Contato</h2>
-            <ul>
-                <li>Email: juliana.jardim@hotmail.com</li>
-                <li>Telefone: (81) 992954591</li>
-                <li>Cidade: Olinda - PE</li>
-            </ul>
-        </section>
+    <div class="resume-wrapper">
+        
+        <!-- COLUNA ESQUERDA (Sidebar) -->
+        <aside class="sidebar">
+            <div class="profile-container">
+                <img src="images/juliana.jpg" alt="Foto de Juliana Jardim" class="profile-img">
+            </div>
+            
+            <div class="sidebar-content">
+                <section class="contact-info">
+                    <h3>Contato</h3>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> juliana.jardim@hotmail.com</li>
+                        <li><i class="fab fa-whatsapp"></i> (81) 99295-4591</li>
+                        <li><i class="fab fa-linkedin"></i> linkedin.com/in/juliana-jardim-70639578/</li>
+                        <li><i class="fab fa-github"></i> github.com/julianajp27</li>
+                    </ul>
+                </section>
 
-        <section>
-            <h2>Formação Acadêmica</h2>
-            <p>Administração - FOCCA - Faculdade Olindense de Ciências Contábeis e Administrativas</p>
-            <p>Pós-graduação em Controladoria - SENAC-SP</p>
-            <p>Cursando ADS na Faculdade Senac-Recife</p>
-        </section>
+                <section class="skills-section">
+                    <h3>Habilidades</h3>
+                    <div class="skills-container">
+                        <span>Java (Spring Boot)</span>
+                        <span>Python (Flask/Pandas)</span>
+                        <span>JavaScript</span>
+                        <span>SQL (MySQL)</span>
+                        <span>MongoDB</span>
+                        <span>HTML/CSS</span>
+                        <span>UML</span>
+                        <span>PWA</span>
+                        <span>Gestão Estratégica</span>
+                        <span>Análise de Dados</span>
+                        <span>Product Owner</span>
+                        <span>Render</span>
+                    
+                    </div>
+                </section>
+            </div>
+        </aside>
 
-        <section>
-            <h2>Experiência Profissional</h2>
-            <p>Banco Bradesco - 7 anos</p>
-            <p>Planeta Limpo Recicláveis - 15 anos</p>
-            <p>FN Serviços de Terceirizações - atual</p>
-        </section>
+        <!-- COLUNA DIREITA (Conteúdo Principal) -->
+        <main class="main-content">
+            <header class="main-header">
+                <h1>Juliana <span>Jardim de Paula</span></h1>
+                <p class="subtitle">Desenvolvimento de Software | Análise de Dados | Gestão Estratégica</p>
+            </header>
 
-        <section>
-            <h2>Projetos</h2>
-            <ul>
-                <li>Mentoria para empresas familiares</li>
-                <li>App educativo de sustentabilidade para crianças</li>
-            </ul>
-        </section>
+            <section id="sobre" class="content-section">
+                <h2><i class="fas fa-user-tie"></i> Sobre Mim</h2>
+                <p>Profissional com sólida base analítica e estratégica, com mestrado em Controladoria e Finanças e graduação em Administração. Atualmente em transição de carreira, cursando Análise e Desenvolvimento de Sistemas, com foco em desenvolvimento de software e análise de dados. Apaixonada por unir o entendimento de regras de negócios à tecnologia para arquitetar soluções eficientes e focadas em resultados.</p>
+            </section>
 
-        <button onclick="toggleExtra()">Mostrar mais detalhes</button>
-        <div id="extra" class="hidden">
-            <p>Tenho facilidade em organização, planejamento e estruturação de processos.</p>
-            <P>Estou buscando atuar com mais estratégia e uso de tecnologia.</p>
-        </div>
+            <section id="projetos" class="content-section">
+                <h2><i class="fas fa-project-diagram"></i> Projetos em Destaque</h2>
+
+                <!-- Projeto KORE -->
+                <article class="projeto-card">
+                    <div class="projeto-header">
+                        <h3>Kore</h3>
+                        <span class="tag">Fullstack</span>
+                    </div>
+                    <p class="projeto-resume">Sistema de Gestão de Atividades Complementares Acadêmicas.</p>
+                    <div class="detalhes-projeto">
+                        <p>Atuação no desenvolvimento fullstack e integração do sistema. Experiência prática com a integração do frontend e implantação (deploy) da aplicação utilizando a plataforma <strong>Render</strong>, com gerenciamento de banco de dados no <strong>MongoDB</strong>, além da resolução de problemas técnicos (troubleshooting).</p>
+                    </div>
+                    <button class="btn-design-wix">Ver mais detalhes <i class="fas fa-chevron-down"></i></button>
+                </article>
+
+                <!-- Projeto SISTEMA 47 -->
+                <article class="projeto-card">
+                    <div class="projeto-header">
+                        <h3>Sistema 47</h3>
+                        <span class="tag">Product Owner</span>
+                    </div>
+                    <p class="projeto-resume">Ecossistema de Gestão Industrial e Inteligência de Negócios.</p>
+                    <div class="detalhes-projeto">
+                        <p>Atuação como Product Owner no planejamento, integração e documentação de uma plataforma focada em predição de custos. Acompanhamento do ciclo de desenvolvimento em Python (Flask) e MySQL, incorporando recursos de Machine Learning, dashboards analíticos dinâmicos e chatbot assistente para substituir processos manuais por automação inteligente.</p>
+                    </div>
+                    <button class="btn-design-wix">Ver mais detalhes <i class="fas fa-chevron-down"></i></button>
+                </article>
+
+                <!-- Projeto FLAT 16 -->
+                <article class="projeto-card">
+                    <div class="projeto-header">
+                        <h3>Flat 16</h3>
+                        <span class="tag">Gestão & Marketing</span>
+                    </div>
+                    <p class="projeto-resume">Administração e Estratégia de Locação por Temporada.</p>
+                    <div class="detalhes-projeto">
+                        <p>Administração integral e marketing de uma propriedade de locação por temporada localizada em Serra Negra (PE). Aplicação de lógica analítica para precificação sazonal e desenvolvimento de identidade visual, incluindo edição de imagens e copywriting para redes sociais.</p>
+                    </div>
+                    <button class="btn-design-wix">Ver mais detalhes <i class="fas fa-chevron-down"></i></button>
+                </article>
+            </section>
+        </main>
     </div>
 
+    <!-- Conectando o arquivo de interatividade (JavaScript) -->
     <script src="script.js"></script>
 </body>
 </html>

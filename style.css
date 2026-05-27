@@ -1,63 +1,291 @@
+/* --- RESET E BÁSICO (Estilo Wix limpo) --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #0ea5e9; /* Azul Tech Vibrante para detalhes e botões */
+    --secondary-color: #334155; /* Cinza Escuro para texto principal */
+    
+    /* Cores de fundo customizadas */
+    --bg-body: #0038A8; /* Azul da bandeira de Pernambuco para o fundo da tela */
+    --bg-cream: #fdfbf7; /* Creme suave e elegante para a área de texto */
+    --bg-sidebar: #0f172a; /* Azul marinho muito escuro para a barra lateral */
+    --bg-light-blue: #f0f6fa; /* Azul claro acinzentado */
+    
+    --text-muted: #64748b;
+    --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+    --shadow-md: 0 10px 25px rgba(0,0,0,0.2); /* Sombra mais forte para destacar no azul */
+    --transition: all 0.3s ease;
+}
+
 body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    background-color: #f5f5f5;
-    color: #333;
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-body);
+    color: var(--secondary-color);
+    line-height: 1.6;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
 }
 
-.container {
-    max-width: 800px;
-    margin: 40px auto;
-    padding: 20px;
-    background-color: #fff;
-    border-radius: 12px;
-    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+/* --- WRAPPER PRINCIPAL (O Cartão do Currículo) --- */
+.resume-wrapper {
+    background-color: var(--bg-cream); /* Fundo da área principal */
+    width: 100%;
+    max-width: 1100px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    display: flex;
 }
 
-header {
+/* --- COLUNA ESQUERDA (Sidebar Escura) --- */
+.sidebar {
+    width: 32%;
+    background-color: var(--bg-sidebar); /* Aplica a cor escura na lateral */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile-container {
+    background-color: transparent;
+    width: 100%;
+    padding: 50px 30px;
     text-align: center;
-    border-bottom: 2px solid #eee;
-    padding-bottom: 10px;
+    border-bottom: 1px solid #1e293b; /* Linha divisória mais escura */
 }
 
-h1 {
-    margin: 0;
-    font-size: 32px;
-    color: #006400;
-}
-
-section {
-    margin-top: 20px;
-}
-
-ul {
-    padding-left: 20px;
-}
-
-button {
-    margin-top: 20px;
-    padding: 10px 15px;
-    background-color: #006400;
-    color: white;
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
-}
-
-button:hover {
-    background-color: #004d00;
-}
-
-.hidden {
-    display: none;
-}
-
-.foto-perfil {
-    display: block;
-    margin: 20px auto;
+.profile-img {
     width: 150px;
     height: 150px;
     border-radius: 50%;
     object-fit: cover;
-    border: 3px solid #006400;
+    border: 4px solid var(--primary-color); /* Borda azul tech na foto para destacar no escuro */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.sidebar-content {
+    padding: 40px 30px;
+    width: 100%;
+}
+
+/* Títulos da Sidebar (Brancos) */
+.sidebar h3 {
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #ffffff; /* Letra branca para dar leitura no fundo escuro */
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--primary-color);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* Textos de Contato da Sidebar (Cinza Claro) */
+.contact-info ul {
+    list-style: none;
+    margin-bottom: 40px;
+}
+
+.contact-info ul li {
+    font-size: 0.9rem;
+    color: #cbd5e1; /* Cinza claro para não ofuscar */
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    word-break: break-all;
+}
+
+.contact-info ul li i {
+    color: var(--primary-color);
+    margin-right: 10px;
+    width: 20px;
+    text-align: center;
+}
+
+/* Tags de Habilidades na Sidebar */
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills-container span {
+    background-color: #1e293b; /* Fundo escuro leve para a tag */
+    color: #e2e8f0; /* Texto claro */
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    border: 1px solid #334155; /* Borda sutil */
+}
+
+/* --- COLUNA DIREITA (Conteúdo Principal - Claro) --- */
+.main-content {
+    width: 68%;
+    padding: 50px 60px;
+}
+
+.main-header {
+    margin-bottom: 50px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.main-header h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: #0f172a;
+    line-height: 1.1;
+    margin-bottom: 10px;
+}
+
+.main-header h1 span {
+    font-weight: 300;
+    color: var(--text-muted);
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: var(--primary-color);
+    font-weight: 500;
+}
+
+.content-section {
+    margin-bottom: 50px;
+}
+
+.content-section h2 {
+    font-size: 1.5rem;
+    color: #0f172a;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.content-section h2 i {
+    color: var(--primary-color);
+}
+
+.content-section p {
+    color: var(--text-muted);
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+/* --- CARDS DE PROJETOS (Alternados) --- */
+.projeto-card {
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    transition: var(--transition);
+    position: relative;
+    border: 1px solid transparent;
+}
+
+/* Ímpar: Fundo Azul Claro */
+.projeto-card:nth-child(odd) {
+    background-color: var(--bg-light-blue);
+    border-color: #e0eaf5;
+}
+
+/* Par: Fundo Creme */
+.projeto-card:nth-child(even) {
+    background-color: #f7f4ec;
+    border-color: #ede9df;
+}
+
+.projeto-card:hover {
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+    transform: translateY(-2px);
+}
+
+.projeto-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.projeto-card h3 {
+    font-size: 1.3rem;
+    color: #0f172a;
+}
+
+.tag {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--primary-color);
+    background-color: rgba(14, 165, 233, 0.1);
+    padding: 4px 10px;
+    border-radius: 4px;
+}
+
+.projeto-resume {
+    font-size: 0.95rem !important;
+    font-style: italic;
+    color: var(--secondary-color) !important;
+    margin-bottom: 0px !important;
+}
+
+.detalhes-projeto {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px dashed #cbd5e1;
+}
+
+/* --- BOTÃO MODERNO WIX --- */
+.btn-design-wix {
+    background-color: transparent;
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+    padding: 10px 24px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: var(--transition);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-design-wix:hover {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(14, 165, 233, 0.3);
+    transform: translateY(-2px);
+}
+
+.btn-design-wix:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 6px rgba(14, 165, 233, 0.3);
+}
+
+.btn-design-wix i {
+    transition: var(--transition);
+}
+
+.btn-design-wix.active i {
+    transform: rotate(180deg);
+}
+
+/* --- RESPONSIVIDADE (Para Celular) --- */
+@media (max-width: 850px) {
+    body { padding: 10px; }
+    .resume-wrapper { flex-direction: column; }
+    .sidebar { width: 100%; border-right: none; border-bottom: 1px solid #1e293b; }
+    .main-content { width: 100%; padding: 30px; }
+    .main-header h1 { font-size: 2rem; }
+    .projeto-header { flex-direction: column; align-items: flex-start; gap: 5px; }
 }
