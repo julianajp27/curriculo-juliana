@@ -1,49 +1,21 @@
-# Currículo Online - Juliana Jardim
+# Currículo e portfólio — Juliana Jardim
 
-Este é um projeto simples de currículo pessoal desenvolvido com HTML, CSS e JavaScript. 
-Ele exibe informações básicas como formação, experiência, projetos e uma foto de perfil, com estilo moderno e interação para mostrar mais detalhes.
+Site pessoal: https://julianajp27.github.io/curriculo-juliana/
 
-## Estrutura de Pastas
+Apresentação profissional, projetos acadêmicos em equipe, conhecimentos, formação e experiência. Desenvolvido com HTML e CSS, sem dependências externas de fontes ou JavaScript para as interações principais.
 
-curriculo/
+## Estrutura
 
-├── index.html         # Página principal
+- `index.html`: conteúdo e navegação acessível.
+- `style.css`: layout responsivo, estados de foco e impressão.
+- `images/juliana-perfil.jpeg`: foto de perfil.
+- `arquivos/Curriculo_Juliana_Jardim.pdf`: currículo para download.
+- `favicon.svg`: ícone do site.
 
-├── style.css          # Estilos visuais (cores, fontes, layout)
+## Executar localmente
 
-├── script.js          # Função para mostrar/ocultar detalhes
+Na pasta do projeto, execute `python -m http.server 8000` e abra http://localhost:8000.
 
-└── images/
+## Atualização
 
-└── juliana.jpg    # Foto de perfil
-
-
-## Funcionalidades
-
-- Layout limpo e centralizado
-- Foto de perfil com estilo circular
-- Informações de contato, formação, experiência e projetos
-- Botão "Mostrar mais detalhes" com interatividade via JavaScript
-
-## Como visualizar
-
-1. Abra a pasta `curriculo` no VS Code.
-2. Clique com o botão direito em `index.html` e selecione **"Abrir com Live Server"** ou **abra com um navegador**.
-3. Clique no botão para mostrar ou esconder os detalhes adicionais.
-
-## Tecnologias utilizadas
-
-- HTML5
-- CSS3
-- JavaScript
-
-## Imagem de perfil
-
-Coloque sua imagem dentro da pasta `images/` com o nome exato usado no HTML (ex: `juliana.jpg`). A imagem será exibida automaticamente com borda redonda e centralizada.
-
-## Observações
-
-- Se o botão não funcionar, verifique se o arquivo `script.js` está corretamente conectado ao HTML.
-- Use imagens com boa resolução, de preferência quadradas, para um recorte ideal no círculo.
-
-Feito por **Juliana Jardim** | Projeto para prática de HTML, CSS e JS.
+Mantenha os dados de formação, experiência e contato consistentes entre o HTML e o PDF. Os projetos coletivos devem identificar a participação individual sem atribuir toda a entrega a uma única integrante. Confira links, download e navegação em telas pequenas antes de publicar.

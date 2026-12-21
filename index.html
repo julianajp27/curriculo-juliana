@@ -1,116 +1,56 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Currículo - Juliana Jardim de Paula</title>
-    <!-- Fonte Moderna (Poppins) do Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <!-- Ícones Profissionais (FontAwesome) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <!-- Conectando o arquivo de estilos -->
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Juliana Jardim: estudante de ADS no Senac Recife, com experiência em Administração e Finanças. Conheça meus projetos em desenvolvimento web, APIs e QA.">
+  <meta name="theme-color" content="#0038a8">
+  <meta property="og:title" content="Juliana Jardim | Desenvolvimento Web e QA">
+  <meta property="og:description" content="Tecnologia com visão de negócio. Conheça minha trajetória, projetos e conhecimentos.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://julianajp27.github.io/curriculo-juliana/">
+  <meta property="og:image" content="https://julianajp27.github.io/curriculo-juliana/images/juliana-perfil.jpeg">
+  <title>Juliana Jardim | Desenvolvimento Web e QA</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <div class="resume-wrapper">
-        
-        <!-- COLUNA ESQUERDA (Sidebar) -->
-        <aside class="sidebar">
-            <div class="profile-container">
-                <img src="images/juliana.jpg" alt="Foto de Juliana Jardim" class="profile-img">
-            </div>
-            
-            <div class="sidebar-content">
-                <section class="contact-info">
-                    <h3>Contato</h3>
-                    <ul>
-                        <li><i class="fas fa-envelope"></i> juliana.jardim@hotmail.com</li>
-                        <li><i class="fab fa-whatsapp"></i> (81) 99295-4591</li>
-                        <li><i class="fab fa-linkedin"></i> linkedin.com/in/juliana-jardim-70639578/</li>
-                        <li><i class="fab fa-github"></i> github.com/julianajp27</li>
-                    </ul>
-                </section>
-
-                <section class="skills-section">
-                    <h3>Habilidades</h3>
-                    <div class="skills-container">
-                        <span>Java (Spring Boot)</span>
-                        <span>Python (Flask/Pandas)</span>
-                        <span>JavaScript</span>
-                        <span>SQL (MySQL)</span>
-                        <span>MongoDB</span>
-                        <span>HTML/CSS</span>
-                        <span>UML</span>
-                        <span>PWA</span>
-                        <span>Gestão Estratégica</span>
-                        <span>Análise de Dados</span>
-                        <span>Product Owner</span>
-                        <span>Render</span>
-                    
-                    </div>
-                </section>
-            </div>
-        </aside>
-
-        <!-- COLUNA DIREITA (Conteúdo Principal) -->
-        <main class="main-content">
-            <header class="main-header">
-                <h1>Juliana <span>Jardim de Paula</span></h1>
-                <p class="subtitle">Desenvolvimento de Software | Análise de Dados | Gestão Estratégica</p>
-            </header>
-
-            <section id="sobre" class="content-section">
-                <h2><i class="fas fa-user-tie"></i> Sobre Mim</h2>
-                <p>Profissional com sólida base analítica e estratégica, com mestrado em Controladoria e Finanças e graduação em Administração. Atualmente em transição de carreira, cursando Análise e Desenvolvimento de Sistemas, com foco em desenvolvimento de software e análise de dados. Apaixonada por unir o entendimento de regras de negócios à tecnologia para arquitetar soluções eficientes e focadas em resultados.</p>
-            </section>
-
-            <section id="projetos" class="content-section">
-                <h2><i class="fas fa-project-diagram"></i> Projetos em Destaque</h2>
-
-                <!-- Projeto KORE -->
-                <article class="projeto-card">
-                    <div class="projeto-header">
-                        <h3>Kore</h3>
-                        <span class="tag">Fullstack</span>
-                    </div>
-                    <p class="projeto-resume">Sistema de Gestão de Atividades Complementares Acadêmicas.</p>
-                    <div class="detalhes-projeto">
-                        <p>Atuação no desenvolvimento fullstack e integração do sistema. Experiência prática com a integração do frontend e implantação (deploy) da aplicação utilizando a plataforma <strong>Render</strong>, com gerenciamento de banco de dados no <strong>MongoDB</strong>, além da resolução de problemas técnicos (troubleshooting).</p>
-                    </div>
-                    <button class="btn-design-wix">Ver mais detalhes <i class="fas fa-chevron-down"></i></button>
-                </article>
-
-                <!-- Projeto SISTEMA 47 -->
-                <article class="projeto-card">
-                    <div class="projeto-header">
-                        <h3>Sistema 47</h3>
-                        <span class="tag">Product Owner</span>
-                    </div>
-                    <p class="projeto-resume">Ecossistema de Gestão Industrial e Inteligência de Negócios.</p>
-                    <div class="detalhes-projeto">
-                        <p>Atuação como Product Owner no planejamento, integração e documentação de uma plataforma focada em predição de custos. Acompanhamento do ciclo de desenvolvimento em Python (Flask) e MySQL, incorporando recursos de Machine Learning, dashboards analíticos dinâmicos e chatbot assistente para substituir processos manuais por automação inteligente.</p>
-                    </div>
-                    <button class="btn-design-wix">Ver mais detalhes <i class="fas fa-chevron-down"></i></button>
-                </article>
-
-                <!-- Projeto FLAT 16 -->
-                <article class="projeto-card">
-                    <div class="projeto-header">
-                        <h3>Flat 16</h3>
-                        <span class="tag">Gestão & Marketing</span>
-                    </div>
-                    <p class="projeto-resume">Administração e Estratégia de Locação por Temporada.</p>
-                    <div class="detalhes-projeto">
-                        <p>Administração integral e marketing de uma propriedade de locação por temporada localizada em Serra Negra (PE). Aplicação de lógica analítica para precificação sazonal e desenvolvimento de identidade visual, incluindo edição de imagens e copywriting para redes sociais.</p>
-                    </div>
-                    <button class="btn-design-wix">Ver mais detalhes <i class="fas fa-chevron-down"></i></button>
-                </article>
-            </section>
-        </main>
-    </div>
-
-    <!-- Conectando o arquivo de interatividade (JavaScript) -->
-    <script src="script.js"></script>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div class="page">
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Juliana Jardim, início">JJ<span>.</span></a>
+      <nav aria-label="Navegação principal"><a href="#projetos">Projetos</a><a href="#trajetoria">Trajetória</a><a href="#contato">Contato</a></nav>
+    </header>
+    <main id="conteudo">
+      <section class="hero" id="inicio" aria-labelledby="nome">
+        <div class="hero-copy">
+          <p class="eyebrow">PORTFÓLIO · PERNAMBUCO</p>
+          <h1 id="nome">Juliana<br><span>Jardim de Paula</span></h1>
+          <p class="role">Desenvolvimento Web <span aria-hidden="true">&</span> QA</p>
+          <p class="intro">Tecnologia com visão de negócio. Estudante de ADS, com experiência em Administração, Finanças e gestão de equipes.</p>
+          <p class="availability"><span aria-hidden="true">●</span> Em busca de estágio ou júnior · Pernambuco e remoto</p>
+          <div class="actions"><a class="button primary" href="mailto:juliana.jardim@hotmail.com">Vamos conversar <span aria-hidden="true">↗</span></a><a class="button secondary" href="arquivos/Curriculo_Juliana_Jardim.pdf" download>Baixar currículo PDF <span aria-hidden="true">↓</span></a></div>
+        </div>
+        <div class="portrait"><img src="images/juliana-perfil.jpeg" alt="Juliana Jardim de Paula" width="1152" height="1536" fetchpriority="high"><p>Processos, pessoas<br><strong>e soluções digitais.</strong></p></div>
+      </section>
+      <section class="about section" aria-labelledby="sobre-titulo">
+        <div><p class="eyebrow">SOBRE MIM</p><h2 id="sobre-titulo">Da experiência em negócios<br>à construção de soluções.</h2></div>
+        <div><p>Sou estudante de Análise e Desenvolvimento de Sistemas na Faculdade Senac Recife, formada em Administração e pós-graduada em Controladoria e Finanças.</p><p>Minha trajetória inclui atendimento bancário, controles financeiros, rotinas administrativas e gestão de equipes. Hoje, conecto essa experiência a projetos acadêmicos e práticos com APIs, bancos de dados e aplicações web, com interesse em desenvolvimento e qualidade de software.</p></div>
+      </section>
+      <section class="section" id="projetos" aria-labelledby="projetos-titulo">
+        <div class="section-heading"><div><p class="eyebrow">DA IDEIA À PRÁTICA</p><h2 id="projetos-titulo">Projetos em destaque</h2></div><a class="text-link" href="https://github.com/julianajp27" target="_blank" rel="noopener noreferrer">Todos no GitHub ↗</a></div>
+        <p class="section-lead">Projetos acadêmicos desenvolvidos em equipe. Os repositórios reúnem o código, a documentação e o histórico de colaboração.</p>
+        <div class="projects">
+          <article class="project"><div class="project-top"><span class="project-number">01 / IoT & WEB</span><span class="label">Em equipe</span></div><h3>Chico Sense</h3><p>Monitoramento de temperatura e umidade no transporte de cargas, com integração de dados de sensores e painel web.</p><ul class="tags" aria-label="Tecnologias do Chico Sense"><li>FastAPI</li><li>React</li><li>PostgreSQL</li><li>ThingSpeak</li></ul><details><summary>Participação e qualidade</summary><div class="detail-body"><p>Minha participação inclui atividades de QA e estudos de detecção de anomalias com dados históricos dos sensores.</p><p>O projeto reúne documentação de integração e uma configuração de GitHub Actions para build e testes de frontend e backend.</p><a href="https://github.com/julianajp27/chico-sense-iot/actions" target="_blank" rel="noopener noreferrer">Consultar execuções dos testes ↗</a></div></details><a class="project-link" href="https://github.com/julianajp27/chico-sense-iot" target="_blank" rel="noopener noreferrer">Código e documentação <span aria-hidden="true">↗</span></a></article>
+          <article class="project"><div class="project-top"><span class="project-number">02 / API & DADOS</span><span class="label">Em equipe</span></div><h3>Biblioteca Comunitária</h3><p>Gestão de livros, empréstimos e devoluções, com regras de disponibilidade, limites por leitor e consulta de atrasos.</p><ul class="tags" aria-label="Tecnologias da Biblioteca"><li>Python</li><li>Flask</li><li>PostgreSQL</li><li>SQL</li></ul><details><summary>Participação e qualidade</summary><div class="detail-body"><p>Atuei na organização do repositório e das tarefas, na API com Flask e PostgreSQL e em atividades de testes e documentação individual.</p><p>A documentação coletiva inclui regras de negócio, critérios de aceitação e plano de testes. A responsabilidade de QA da equipe está identificada no repositório.</p></div></details><a class="project-link" href="https://github.com/julianajp27/biblioteca-comunitaria" target="_blank" rel="noopener noreferrer">Código e documentação <span aria-hidden="true">↗</span></a></article>
+          <article class="project"><div class="project-top"><span class="project-number">03 / MOBILE</span><span class="label">Em equipe</span></div><h3>KORE Mobile</h3><p>Aplicativo para envio de certificados e acompanhamento das horas de atividades complementares acadêmicas.</p><ul class="tags" aria-label="Tecnologias do KORE"><li>React Native</li><li>Expo</li><li>JavaScript</li><li>API</li></ul><details><summary>Contexto do projeto</summary><div class="detail-body"><p>Integro a equipe do projeto acadêmico de Coding: Mobile. O aplicativo reúne autenticação, envio de documentos e consulta de atividades por curso.</p><p>A documentação apresenta os fluxos, a integração com o backend e as instruções para execução. O histórico de commits registra as contribuições da equipe.</p></div></details><a class="project-link" href="https://github.com/julianajp27/kore-mobile" target="_blank" rel="noopener noreferrer">Código e documentação <span aria-hidden="true">↗</span></a></article>
+        </div>
+      </section>
+      <section class="section skills-section" aria-labelledby="conhecimentos-titulo"><p class="eyebrow">APRENDIZADO APLICADO</p><h2 id="conhecimentos-titulo">Tecnologias e conhecimentos</h2><p class="section-lead">Ferramentas com as quais tenho contato em estudos e projetos.</p><div class="skills-grid"><div><h3>Desenvolvimento</h3><p>Python · JavaScript · Java · HTML · CSS · TypeScript · Flask · FastAPI · React · React Native</p></div><div><h3>Bancos de dados</h3><p>PostgreSQL · MySQL · MongoDB · SQL</p></div><div><h3>Qualidade de software</h3><p>Casos de teste · Testes de API · Selenium IDE · pytest · Documentação de defeitos</p></div><div><h3>Ferramentas e dados</h3><p>Git · GitHub · GitHub Actions · Linux básico · Pandas · ThingSpeak · Estudos de IA e IoT</p></div></div></section>
+      <section class="section trajectory" id="trajetoria" aria-labelledby="trajetoria-titulo"><div class="section-heading"><div><p class="eyebrow">TRAJETÓRIA</p><h2 id="trajetoria-titulo">Experiência que soma.</h2></div></div><div class="trajectory-grid"><div><h3 class="column-title">Formação</h3><div class="timeline-item"><span class="label">Em andamento</span><h4>Análise e Desenvolvimento de Sistemas</h4><p>Faculdade Senac Recife</p></div><div class="timeline-item"><span class="label">Pós-graduação</span><h4>Controladoria e Finanças</h4><p>Senac São Paulo</p></div><div class="timeline-item"><span class="label">Graduação</span><h4>Administração</h4></div></div><div><h3 class="column-title">Experiência profissional</h3><div class="timeline-item"><span class="label">2002–2009</span><h4>Bradesco</h4><p>Atuação como caixa e assistente de pessoas físicas e jurídicas, com atendimento e rotinas de cadastro.</p></div><div class="timeline-item"><h4>Administrativo e financeiro</h4><p>Experiência com controles de caixa, acompanhamento de pagamentos, salários, conferência de informações e trabalho remoto.</p></div><div class="timeline-item"><h4>Gestão de equipes e processos</h4><p>Supervisão de mais de 30 colaboradores, administração de empresa de terceirizações e apoio a rotinas de contratação e documentação.</p></div></div></div></section>
+      <section class="contact section" id="contato" aria-labelledby="contato-titulo"><div><p class="eyebrow">VAMOS CONVERSAR?</p><h2 id="contato-titulo">Uma oportunidade para<br>aprender e contribuir.</h2><p>Busco estágio ou posição júnior em desenvolvimento web ou QA, em Pernambuco ou remotamente.</p></div><div class="contact-links"><a href="mailto:juliana.jardim@hotmail.com"><span>E-mail</span><strong>juliana.jardim@hotmail.com ↗</strong></a><a href="https://wa.me/5581992954591" target="_blank" rel="noopener noreferrer"><span>WhatsApp</span><strong>(81) 99295-4591 ↗</strong></a><a href="https://www.linkedin.com/in/juliana-jardim-70639578/" target="_blank" rel="noopener noreferrer"><span>Perfil profissional</span><strong>LinkedIn ↗</strong></a><a href="https://github.com/julianajp27" target="_blank" rel="noopener noreferrer"><span>Código e projetos</span><strong>GitHub ↗</strong></a></div></section>
+    </main>
+    <footer><span>Juliana Jardim de Paula</span><a href="#inicio">Voltar ao início ↑</a></footer>
+  </div>
 </body>
 </html>
